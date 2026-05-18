@@ -12,21 +12,253 @@
   "Home": {
     "heroEyebrow": "Specialty flame-retardant additives",
     "heroTitle": "Antimony chemistry, from source, with technical depth.",
-    "heroSubtitle": "Backed by 30+ years of Heyi Industrial manufacturing in China, our North America team helps plastics compounders and OEMs spec the right additive — without the middleman markup.",
-    "heroPrimaryCta": "Browse products",
-    "heroSecondaryCta": "Request a sample"
+    "heroSubtitle": "Backed by over 35 years of Heyi Industrial manufacturing, our North America team co-develops the right additive package with you — no middleman markup, full supply chain traceability.",
+    "heroPrimaryCta": "Browse Products",
+    "heroSecondaryCta": "Request a Sample",
+    "valueProps": {
+      "intro": "Why plastics formulators choose Weston Horizon",
+      "sourceAccess": {
+        "title": "Direct from the manufacturer",
+        "body": "Heyi Industrial has produced antimony-based flame retardants since 1989. As Heyi's North American subsidiary, we give you direct access to that capacity — with no trading-house layer between you and the source."
+      },
+      "technicalDepth": {
+        "title": "Formulation-level support",
+        "body": "We don't just ship a drum and send a TDS. Our team will work through your substrate, processing conditions, and FR targets to help you select the right chemistry — whether that's ATO, MCA, MPP, or something else entirely."
+      },
+      "supplyChain": {
+        "title": "Built to your formulation",
+        "body": "Every customer's substrate, processing conditions, and FR targets are different. We co-develop the right additive package rather than picking from a generic shelf. Evaluation samples are stocked in North America; production runs are sourced to your specification with typical 6–8 week lead times."
+      }
+    },
+    "groupCallout": {
+      "title": "One group, three entities — built for global reach",
+      "body": "Heyi Industrial (China) manufactures. Yukon Horizon (Hong Kong) handles international trade. Weston Horizon LLC (US) serves North American customers directly. The structure eliminates unnecessary intermediaries and gives you a single, accountable point of contact in North America.",
+      "learnMoreCta": "Learn About Our Group"
+    },
+    "categories": {
+      "intro": "A focused product portfolio",
+      "antimonyFr": {
+        "title": "Antimony-Based Flame Retardants",
+        "body": "Our heritage product line. Antimony trioxide (ATO), sodium antimonate, and related synergists for halogenated FR systems across wire & cable, E&E, and automotive applications.",
+        "cta": "See Products"
+      },
+      "halogenFreeFr": {
+        "title": "Halogen-Free Flame Retardants",
+        "body": "A growing portfolio of non-halogen alternatives including melamine cyanurate (MCA), melamine polyphosphate (MPP), and additional phosphorus- and nitrogen-based additives for sustainability-driven specifications.",
+        "cta": "See Products"
+      },
+      "engineeringPlastics": {
+        "title": "High-Performance Engineering Plastics",
+        "body": "PPS, PEEK, LCP, and PPA grades engineered for sustained high temperatures, aggressive chemical environments, tight dimensional stability, and the mechanical loads of automotive under-hood, EV battery, and precision E&E applications.",
+        "cta": "See Products"
+      }
+    },
+    "audiences": {
+      "intro": "Who we work with",
+      "compounders": {
+        "title": "Plastics Compounders & Manufacturers",
+        "body": "Technical data sheets, certificates of analysis, and MSDS — plus a team that will sit with you on the formulation problem. Every engagement starts with your substrate and FR targets; we co-develop the additive package from there. Evaluation samples from NA stock; production to your specification with 6–8 week lead times.",
+        "cta": "Get Technical Data"
+      },
+      "oems": {
+        "title": "Brand Owners & OEMs",
+        "body": "Specifying a material for a new platform? We can help with regulatory compliance data, sustainability certifications, and long-term supply continuity planning.",
+        "cta": "Discuss Your Specification"
+      },
+      "distributors": {
+        "title": "Distributors & Trading Houses",
+        "body": "Interested in adding our antimony or halogen-free FR lines to your portfolio? Contact us to discuss territory, pricing, and stocking programs.",
+        "cta": "Inquire About Distribution"
+      }
+    },
+    "closing": {
+      "headline": "Ready to find the right flame retardant for your formulation?",
+      "body": "Send us your substrate, application, and FR targets. We'll respond with a product recommendation and, where appropriate, arrange a sample.",
+      "cta": "Start a Conversation"
+    }
   },
   "About": {
     "title": "About Weston Horizon",
-    "intro": "Three companies, one vertically integrated supply chain for specialty flame-retardant additives and high-performance engineering plastics."
+    "intro": "Three companies, one vertically integrated supply chain for specialty flame-retardant additives and high-performance engineering plastics.",
+    "groupStructure": {
+      "intro": "Our corporate structure is designed to deliver manufacturer-direct access to North American customers, with no unnecessary intermediaries.",
+      "heyi": {
+        "title": "Heyi Industrial",
+        "established": "Founded 1989 (as Dongguan Guanyang Industrial Limited)",
+        "location": "Dongguan, Guangdong Province, China",
+        "role": "Parent company and manufacturer",
+        "body": "Heyi Industrial traces its origins to Dongguan Guanyang Industrial Limited, founded in 1989. After [rename year TBD], the company has operated under the Heyi Industrial name, building over 35 years of continuous manufacturing experience in antimony flame retardants and engineering plastics from its facility in Dongguan, Guangdong Province, China."
+      },
+      "yukon": {
+        "title": "Yukon Horizon",
+        "established": "Incorporated in Hong Kong",
+        "location": "Hong Kong",
+        "role": "International trade subsidiary",
+        "body": "Yukon Horizon is a fully-owned subsidiary of Heyi Industrial, based in Hong Kong. It manages international import and export operations, handling global logistics and trade compliance for the group's cross-border business."
+      },
+      "weston": {
+        "title": "Weston Horizon LLC",
+        "established": "Incorporated 2022",
+        "location": "United States",
+        "role": "North American sales and technical support",
+        "body": "Weston Horizon LLC is the North American face of the group, incorporated in the United States in 2022. We work directly with plastics compounders, OEMs, and distributors across North America — providing technical support, competitive pricing from direct manufacturing access, and a local point of accountability."
+      }
+    },
+    "values": {
+      "intro": "What we stand for",
+      "sourceIntegrity": {
+        "title": "Source integrity",
+        "body": "We are the manufacturer, not a reseller. Every product we supply traces directly to Heyi Industrial's facilities, giving customers full supply chain visibility."
+      },
+      "technicalHonesty": {
+        "title": "Technical honesty",
+        "body": "We will tell you when a product is the right fit for your application — and when it isn't. Our goal is a long-term relationship, not a single transaction."
+      },
+      "coDevelopment": {
+        "title": "Built around your formulation",
+        "body": "We partner with customers on R&D rather than push a one-size catalog. Sample quantities are stocked in North America for evaluation; production runs are sourced to your specification with typical 6–8 week lead times."
+      },
+      "responsiveService": {
+        "title": "Responsive service",
+        "body": "You will hear back from a technical contact, not a call center. Our North America team is reachable by email and phone during business hours."
+      }
+    },
+    "closing": {
+      "headline": "Want to learn more about our group or products?",
+      "body": "Reach out to our North America team. We're happy to share more about our manufacturing capabilities, product certifications, and how we can support your supply chain.",
+      "cta": "Contact Us"
+    }
   },
   "Products": {
     "title": "Products",
-    "intro": "A focused portfolio of antimony-based and halogen-free flame retardants, plus high-performance engineering plastics for extreme conditions."
+    "intro": "A focused portfolio of antimony-based and halogen-free flame retardants, plus high-performance engineering plastics for extreme conditions. All production is sourced to customer specification — evaluation samples are available from North American stock, and typical production lead times are 6–8 weeks.",
+    "categories": {
+      "antimonyFr": {
+        "title": "Antimony-Based Flame Retardants",
+        "body": "Our heritage specialty. Antimony compounds act as potent synergists in halogenated flame-retardant systems, dramatically increasing the efficiency of halogen-donor FR additives. Suitable for wire & cable, electrical & electronic components, automotive interiors, and industrial plastics.",
+        "typicalProducts": [
+          "Antimony trioxide (ATO, Sb₂O₃)",
+          "Sodium antimonate (NaAbO₃)",
+          "Antimony pentoxide (Sb₂O₅) dispersion",
+          "[TBD — confirm full product grades offered]"
+        ],
+        "applications": [
+          "PVC wire and cable insulation",
+          "Thermoset and thermoplastic compounds for E&E",
+          "Automotive interior components (seat fabrics, wire harnesses)",
+          "Industrial plastic housings and enclosures"
+        ],
+        "inquireCta": "Inquire About This Product",
+        "sampleCta": "Request a Sample"
+      },
+      "halogenFreeFr": {
+        "title": "Halogen-Free Flame Retardants",
+        "body": "As OEM and regulatory demand shifts toward lower-toxicity flame retardant systems, we have built a growing portfolio of halogen-free alternatives. These products are used in polyamide (PA), polypropylene (PP), thermoplastic polyurethane (TPU), and other engineering resins.",
+        "typicalProducts": [
+          "Melamine cyanurate (MCA)",
+          "Melamine polyphosphate (MPP)",
+          "[TBD — confirm any additional halogen-free products: ammonium polyphosphate, aluminium diethylphosphinate, etc.]"
+        ],
+        "applications": [
+          "Polyamide (PA6, PA66) engineering compounds",
+          "Polypropylene (PP) compounds for E&E",
+          "Thermoplastic polyurethane (TPU) cable jackets",
+          "EV battery module components requiring low-smoke, halogen-free ratings"
+        ],
+        "inquireCta": "Inquire About This Product",
+        "sampleCta": "Request a Sample"
+      },
+      "engineeringPlastics": {
+        "title": "High-Performance Engineering Plastics",
+        "body": "PPS, PEEK, LCP, and PPA grades engineered for demanding conditions — sustained high temperatures, aggressive chemical environments, tight dimensional stability, and the mechanical loads of automotive under-hood, EV battery, and precision E&E applications. Grades are sourced to customer specification; contact us to discuss your requirements.",
+        "typicalProducts": [
+          "PPS — high-temp chemical resistance, under-hood automotive, electrical connectors",
+          "PEEK — highest-tier engineering thermoplastic, demanding industrial and aerospace applications",
+          "LCP — low CTE for precision connectors and E&E components",
+          "PPA — high-temp nylon for EV battery and electrical housings"
+        ],
+        "applications": [
+          "Under-hood automotive components",
+          "High-pressure industrial fluid handling",
+          "Electrical connectors and sockets rated for elevated temperatures",
+          "Structural components in extreme-temperature environments"
+        ],
+        "inquireCta": "Inquire About This Product",
+        "sampleCta": "Request a Sample"
+      }
+    },
+    "industries": {
+      "intro": "Industries we serve",
+      "automotive": {
+        "title": "Automotive",
+        "body": "Flame-retardant additives and engineering plastics for interior trim, wire harnesses, under-hood components, and EV battery modules. We can support UL94 and FMVSS 302 specification requirements."
+      },
+      "electricalElectronic": {
+        "title": "Electrical & Electronics",
+        "body": "ATO-based and halogen-free FR systems for PCB substrates, connector housings, cable insulation, and power distribution enclosures. UL94 V-0 and V-2 targets routinely achieved."
+      },
+      "wireCable": {
+        "title": "Wire & Cable",
+        "body": "Antimony trioxide for PVC-based wire and cable insulation, plus halogen-free alternatives for low-smoke, zero-halogen (LSZH) cable jacket compounds used in transit, construction, and industrial wiring."
+      },
+      "industrialPlastics": {
+        "title": "Industrial & High-Engineering",
+        "body": "High-performance engineering plastic grades for fluid handling, structural parts, and industrial equipment that must maintain performance under continuous elevated temperatures or pressures."
+      }
+    }
   },
   "Contact": {
     "title": "Contact us",
-    "intro": "Talk to our team about a product, request a sample, or partner with us."
+    "intro": "Talk to our North America team about a product, request a sample, or inquire about distribution partnerships.",
+    "generalInquiry": {
+      "title": "General Inquiry",
+      "body": "Have a product question, need a TDS or MSDS, or want to discuss a supply arrangement? Fill in the form and a member of our North America team will respond within one business day.",
+      "fields": {
+        "name": "Full name",
+        "company": "Company",
+        "email": "Email address",
+        "role": "Your role (e.g., R&D, Procurement, Technical)",
+        "message": "How can we help?"
+      },
+      "submit": "Send Message",
+      "successMessage": "Thank you — we've received your message and will respond within one business day."
+    },
+    "sampleRequest": {
+      "title": "Request a Sample",
+      "body": "Sample quantities are available from North American stock for evaluation and qualification projects. Please provide as much detail as possible about your application so we can confirm product fit before shipping. Production quantities are sourced to your specification with typical 6–8 week lead times.",
+      "fields": {
+        "name": "Full name",
+        "company": "Company",
+        "email": "Email address",
+        "product": "Product of interest (e.g., ATO, MCA, MPP, or describe your FR target)",
+        "intendedApplication": "Intended application and base resin",
+        "targetVolume": "Estimated annual volume (optional)",
+        "shippingAddress": "Shipping address for sample"
+      },
+      "submit": "Submit Sample Request",
+      "successMessage": "Thank you — we'll review your sample request and follow up within two business days to confirm availability and next steps."
+    },
+    "offices": {
+      "intro": "Our offices",
+      "weston": {
+        "name": "Weston Horizon LLC (North America)",
+        "address": "[TBD — US mailing address]",
+        "phone": "[TBD — US phone number]",
+        "email": "info@westonhorizon.com"
+      },
+      "yukon": {
+        "name": "Yukon Horizon (Hong Kong)",
+        "address": "[TBD — Hong Kong office address]",
+        "phone": "[TBD — HK phone number]",
+        "email": "[TBD — Yukon Horizon contact email]"
+      },
+      "heyi": {
+        "name": "Heyi Industrial (China)",
+        "address": "[TBD — Heyi factory/office address, China]",
+        "phone": "[TBD — China phone number]",
+        "email": "[TBD — Heyi contact email]"
+      }
+    }
   },
   "LanguageSwitcher": {
     "label": "Language",
@@ -34,6 +266,18 @@
     "zh-CN": "中文"
   },
   "Footer": {
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "tagline": "Antimony chemistry, from source, with technical depth.",
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "products": "Products",
+      "contact": "Contact"
+    },
+    "contact": {
+      "label": "North America",
+      "email": "info@westonhorizon.com"
+    },
+    "legal": "Weston Horizon LLC is a fully-owned subsidiary of Heyi Industrial."
   }
 }
