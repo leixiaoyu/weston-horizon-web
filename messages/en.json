@@ -1,0 +1,39 @@
+{
+  "Site": {
+    "name": "Weston Horizon",
+    "tagline": "Antimony chemistry, from source, with technical depth."
+  },
+  "Nav": {
+    "home": "Home",
+    "about": "About",
+    "products": "Products",
+    "contact": "Contact"
+  },
+  "Home": {
+    "heroEyebrow": "Specialty flame-retardant additives",
+    "heroTitle": "Antimony chemistry, from source, with technical depth.",
+    "heroSubtitle": "Backed by 30+ years of Heyi Industrial manufacturing in China, our North America team helps plastics compounders and OEMs spec the right additive — without the middleman markup.",
+    "heroPrimaryCta": "Browse products",
+    "heroSecondaryCta": "Request a sample"
+  },
+  "About": {
+    "title": "About Weston Horizon",
+    "intro": "Three companies, one vertically integrated supply chain for specialty flame-retardant additives and high-performance engineering plastics."
+  },
+  "Products": {
+    "title": "Products",
+    "intro": "A focused portfolio of antimony-based and halogen-free flame retardants, plus high-performance engineering plastics for extreme conditions."
+  },
+  "Contact": {
+    "title": "Contact us",
+    "intro": "Talk to our team about a product, request a sample, or partner with us."
+  },
+  "LanguageSwitcher": {
+    "label": "Language",
+    "en": "English",
+    "zh-CN": "中文"
+  },
+  "Footer": {
+    "rights": "All rights reserved."
+  }
+}

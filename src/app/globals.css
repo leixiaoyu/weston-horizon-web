@@ -1,26 +1,29 @@
 @import "tailwindcss";
 
+/*
+ * Weston Horizon brand tokens.
+ * Navy and teal extracted from the existing wordmark; supporting neutrals
+ * tuned for a professional industrial/chemicals brand.
+ */
+@theme {
+  --color-brand-navy: #1B3A5C;
+  --color-brand-navy-700: #244972;
+  --color-brand-navy-900: #122849;
+  --color-brand-teal: #3D8D8C;
+  --color-brand-teal-300: #6FB1B0;
+  --color-brand-teal-700: #2E6F6E;
+  --color-brand-cream: #F7F4EE;
+}
+
 :root {
   --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --foreground: #0f172a;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", sans-serif;
 }

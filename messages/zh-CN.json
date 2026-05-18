@@ -1,0 +1,39 @@
+{
+  "Site": {
+    "name": "Weston Horizon",
+    "tagline": "源头锑系阻燃化学,深耕技术服务。"
+  },
+  "Nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "products": "产品",
+    "contact": "联系我们"
+  },
+  "Home": {
+    "heroEyebrow": "特种阻燃添加剂",
+    "heroTitle": "源头锑系阻燃化学,深耕技术服务。",
+    "heroSubtitle": "依托和易工业三十余年中国本土制造经验,我们的北美团队帮助塑料改性企业与OEM客户精准选型——无中间商加价。",
+    "heroPrimaryCta": "浏览产品",
+    "heroSecondaryCta": "申请样品"
+  },
+  "About": {
+    "title": "关于 Weston Horizon",
+    "intro": "三家公司,一条垂直整合的特种阻燃添加剂与高性能工程塑料供应链。"
+  },
+  "Products": {
+    "title": "产品",
+    "intro": "聚焦的产品组合:锑系与非卤阻燃剂,以及面向极端工况的高性能工程塑料。"
+  },
+  "Contact": {
+    "title": "联系我们",
+    "intro": "向我们咨询产品、申请样品,或建立合作。"
+  },
+  "LanguageSwitcher": {
+    "label": "语言",
+    "en": "English",
+    "zh-CN": "中文"
+  },
+  "Footer": {
+    "rights": "版权所有。"
+  }
+}
