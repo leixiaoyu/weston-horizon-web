@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Weston Horizon — Brand Kit Preview</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --navy: #173054;
+      --navy-light: #244972;
+      --cream: #F8F7F4;
+      --teal: #3A868F;
+      --teal-light: #6FB1B0;
+      --slate: #6B7B8E;
+      --slate-soft: #F1F4F7;
+      --sage: #7A9B7E;
+      --success: #16A34A;
+      --warning: #D97706;
+      --error: #DC2626;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background: var(--cream);
+      color: var(--navy);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 64px 32px; }
+    header {
+      padding-bottom: 32px;
+      border-bottom: 1px solid #e2e8f0;
+      margin-bottom: 64px;
+    }
+    h1 {
+      font-size: 40px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      color: var(--navy);
+    }
+    .subtitle {
+      margin-top: 12px;
+      font-size: 16px;
+      color: var(--slate);
+    }
+    section { margin-bottom: 80px; }
+    h2 {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 8px;
+    }
+    h3 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-top: 32px;
+      margin-bottom: 16px;
+      color: var(--navy);
+    }
+    .section-intro {
+      color: var(--slate);
+      font-size: 15px;
+      margin-bottom: 32px;
+      max-width: 680px;
+    }
+
+    /* ---- Palette ---- */
+    .swatch-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .swatch {
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #e2e8f0;
+      background: white;
+    }
+    .swatch-color {
+      height: 120px;
+      display: flex;
+      align-items: flex-end;
+      padding: 16px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .swatch-info {
+      padding: 16px;
+    }
+    .swatch-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+    .swatch-role {
+      font-size: 12px;
+      color: var(--slate);
+      line-height: 1.45;
+    }
+    .functional-row {
+      display: flex;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    .functional-chip {
+      flex: 1;
+      padding: 12px 16px;
+      border-radius: 6px;
+      color: white;
+      font-size: 13px;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* ---- Type specimens ---- */
+    .type-panel {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+    .type-panel + .type-panel { margin-top: 16px; }
+    .type-panel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .type-panel-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--slate);
+    }
+    .type-panel-meta {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: var(--slate);
+    }
+    .type-display { font-size: 56px; line-height: 1.05; font-weight: 800; letter-spacing: -0.025em; color: var(--navy); margin-bottom: 16px; }
+    .type-h1 { font-size: 36px; line-height: 1.2; font-weight: 700; letter-spacing: -0.015em; color: var(--navy); margin-bottom: 12px; }
+    .type-h2 { font-size: 24px; line-height: 1.3; font-weight: 600; color: var(--navy); margin-bottom: 12px; }
+    .type-body { font-size: 16px; line-height: 1.65; color: #334155; margin-bottom: 12px; }
+    .type-small { font-size: 13px; line-height: 1.5; color: var(--slate); }
+
+    .type-option-inter * { font-family: 'Inter', sans-serif; }
+    .type-option-plex .type-display,
+    .type-option-plex .type-h1,
+    .type-option-plex .type-h2 { font-family: 'IBM Plex Sans', sans-serif; }
+    .type-option-plex .type-body,
+    .type-option-plex .type-small { font-family: 'Inter', sans-serif; }
+
+    /* ---- Hero mock ---- */
+    .hero-mock {
+      background: var(--cream);
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 64px 48px;
+      margin-bottom: 16px;
+    }
+    .hero-eyebrow {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--teal);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .hero-title {
+      font-size: 54px;
+      line-height: 1.08;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--navy);
+      margin-bottom: 20px;
+      max-width: 900px;
+    }
+    .hero-sub {
+      font-size: 18px;
+      line-height: 1.55;
+      color: #334155;
+      max-width: 720px;
+      margin-bottom: 28px;
+    }
+    .cta-row { display: flex; gap: 12px; }
+    .btn {
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-size: 15px;
+      font-weight: 500;
+      text-decoration: none;
+      display: inline-block;
+      transition: opacity .15s ease;
+    }
+    .btn:hover { opacity: 0.9; }
+    .btn-primary { background: var(--navy); color: white; }
+    .btn-secondary { background: transparent; color: var(--navy); border: 1px solid var(--navy); }
+
+    .hero-plex .hero-title { font-family: 'IBM Plex Sans', sans-serif; }
+
+    /* ---- CJK preview ---- */
+    .cjk-preview {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 32px;
+    }
+    .cjk-display {
+      font-family: 'Noto Sans SC', 'Inter', sans-serif;
+      font-size: 40px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+    .cjk-body {
+      font-family: 'Noto Sans SC', 'Inter', sans-serif;
+      font-size: 16px;
+      color: #334155;
+      line-height: 1.7;
+    }
+
+    /* ---- Sustainability swatch demo ---- */
+    .sage-callout {
+      margin-top: 16px;
+      padding: 16px 20px;
+      border-left: 4px solid var(--sage);
+      background: rgba(122, 155, 126, 0.08);
+      border-radius: 4px;
+    }
+    .sage-callout-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--sage);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .sage-callout-body {
+      font-size: 14px;
+      color: var(--navy);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <h1>Weston Horizon — Brand Kit Preview</h1>
+      <p class="subtitle">
+        Open this file in a browser. Compare the proposed palette + the two typography options below. Reply with: (1) accept palette or adjust, (2) Inter-only or Plex+Inter.
+      </p>
+    </header>
+
+    <!-- ============ PALETTE ============ -->
+    <section>
+      <h2>Color palette</h2>
+      <p class="section-intro">
+        Two colors are extracted exactly from your wordmark (navy + teal). The other four are proposed complements. Sage is reserved for sustainability/halogen-free content.
+      </p>
+
+      <h3>Primary</h3>
+      <div class="swatch-grid">
+        <div class="swatch">
+          <div class="swatch-color" style="background:#173054; color:white;">#173054</div>
+          <div class="swatch-info">
+            <div class="swatch-name">Primary Dark · Navy</div>
+            <div class="swatch-role">Headings, body text, footer, dark surfaces. <strong>Exact from logo.</strong></div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#F8F7F4; color:#173054; border-bottom:1px solid #e2e8f0;">#F8F7F4</div>
+          <div class="swatch-info">
+            <div class="swatch-name">Primary Light · Warm cream</div>
+            <div class="swatch-role">Page background. Warmer than pure white — softens the corporate feel.</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#3A868F; color:white;">#3A868F</div>
+          <div class="swatch-info">
+            <div class="swatch-name">Brand Accent · Teal</div>
+            <div class="swatch-role">Primary CTAs, links, highlights — one per view. <strong>Exact from logo.</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <h3>Neutrals + Support</h3>
+      <div class="swatch-grid">
+        <div class="swatch">
+          <div class="swatch-color" style="background:#6B7B8E; color:white;">#6B7B8E</div>
+          <div class="swatch-info">
+            <div class="swatch-name">Neutral Mid · Slate</div>
+            <div class="swatch-role">Borders, dividers, secondary text, captions.</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#F1F4F7; color:#173054; border-bottom:1px solid #e2e8f0;">#F1F4F7</div>
+          <div class="swatch-info">
+            <div class="swatch-name">Neutral Soft · Cool gray</div>
+            <div class="swatch-role">Subtle backgrounds, card fills, hover states.</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#7A9B7E; color:white;">#7A9B7E</div>
+          <div class="swatch-info">
+            <div class="swatch-name">Support Accent · Sage</div>
+            <div class="swatch-role">
+              Sustainability / halogen-free content callouts.
+              <div class="sage-callout">
+                <div class="sage-callout-label">Halogen-Free</div>
+                <div class="sage-callout-body">MCA + MPP — phosphorus and nitrogen-based alternatives for sustainability-driven specifications.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3>Functional</h3>
+      <div class="functional-row">
+        <div class="functional-chip" style="background:#16A34A;">✓ Success · #16A34A</div>
+        <div class="functional-chip" style="background:#D97706;">! Warning · #D97706</div>
+        <div class="functional-chip" style="background:#DC2626;">✕ Error · #DC2626</div>
+      </div>
+    </section>
+
+    <!-- ============ TYPE A: INTER ============ -->
+    <section>
+      <h2>Typography — Option A: Single-family Inter</h2>
+      <p class="section-intro">
+        One font family across display and body. Clean, technical, modern. Inter is widely deployed (you've seen it everywhere from Linear to Stripe) — risk: looks like every other B2B SaaS site.
+      </p>
+
+      <div class="type-panel type-option-inter">
+        <div class="type-panel-header">
+          <span class="type-panel-title">Inter — Display + Body</span>
+          <span class="type-panel-meta">Google Fonts · open license</span>
+        </div>
+        <div class="type-display">Antimony chemistry, from source, with technical depth.</div>
+        <div class="type-h1">Built around your formulation.</div>
+        <div class="type-h2">Heyi Industrial · founded 1989 in Dongguan</div>
+        <div class="type-body">
+          Backed by over 35 years of Heyi Industrial manufacturing, our North America team co-develops the right additive package with you — no middleman markup, full supply chain traceability. Evaluation samples are stocked in North America; production runs are sourced to your specification with typical 6–8 week lead times.
+        </div>
+        <div class="type-small">PPS, PEEK, LCP, and PPA grades · UL94 V-0 targets · ISO 9001 quality system</div>
+      </div>
+
+      <h3>Hero in Inter</h3>
+      <div class="hero-mock">
+        <div class="hero-eyebrow">Specialty flame-retardant additives</div>
+        <div class="hero-title" style="font-family: 'Inter', sans-serif;">Antimony chemistry, from source, with technical depth.</div>
+        <div class="hero-sub">Backed by over 35 years of Heyi Industrial manufacturing, our North America team co-develops the right additive package with you — no middleman markup, full supply chain traceability.</div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#">Browse Products</a>
+          <a class="btn btn-secondary" href="#">Request a Sample</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TYPE B: PLEX + INTER ============ -->
+    <section>
+      <h2>Typography — Option B: IBM Plex Sans (display) + Inter (body)</h2>
+      <p class="section-intro">
+        Plex Sans for headings gives a more "engineering firm / industrial chemistry" character. Inter for body keeps reading speed. More distinctive vs the SaaS Inter monoculture. Trade-off: two font families to load.
+      </p>
+
+      <div class="type-panel type-option-plex">
+        <div class="type-panel-header">
+          <span class="type-panel-title">IBM Plex Sans (display) + Inter (body)</span>
+          <span class="type-panel-meta">Both Google Fonts · open license</span>
+        </div>
+        <div class="type-display">Antimony chemistry, from source, with technical depth.</div>
+        <div class="type-h1">Built around your formulation.</div>
+        <div class="type-h2">Heyi Industrial · founded 1989 in Dongguan</div>
+        <div class="type-body">
+          Backed by over 35 years of Heyi Industrial manufacturing, our North America team co-develops the right additive package with you — no middleman markup, full supply chain traceability. Evaluation samples are stocked in North America; production runs are sourced to your specification with typical 6–8 week lead times.
+        </div>
+        <div class="type-small">PPS, PEEK, LCP, and PPA grades · UL94 V-0 targets · ISO 9001 quality system</div>
+      </div>
+
+      <h3>Hero in IBM Plex Sans</h3>
+      <div class="hero-mock hero-plex">
+        <div class="hero-eyebrow">Specialty flame-retardant additives</div>
+        <div class="hero-title">Antimony chemistry, from source, with technical depth.</div>
+        <div class="hero-sub">Backed by over 35 years of Heyi Industrial manufacturing, our North America team co-develops the right additive package with you — no middleman markup, full supply chain traceability.</div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#">Browse Products</a>
+          <a class="btn btn-secondary" href="#">Request a Sample</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CJK ============ -->
+    <section>
+      <h2>Chinese — Noto Sans SC</h2>
+      <p class="section-intro">
+        Pairs cleanly with both Inter and IBM Plex Sans. Falls back to system fonts (PingFang SC / Microsoft YaHei) if Noto is unavailable.
+      </p>
+
+      <div class="cjk-preview">
+        <div class="cjk-display">源头锑系阻燃化学，深耕技术服务。</div>
+        <div class="cjk-body">
+          依托和易工业三十余年中国本土制造经验，我们的北美团队与客户共同研发配方——无中间商加价，全链路可追溯。北美库存评估样品；量产订单按客户配方定制，典型交货周期 6–8 周。
+        </div>
+      </div>
+    </section>
+
+    <footer style="border-top: 1px solid #e2e8f0; padding-top: 32px; color: var(--slate); font-size: 13px;">
+      Generated for Weston Horizon brand-kit decision. Once you reply, I'll lock the choices into the wh-brand skill and rebuild the website tokens.
+    </footer>
+
+  </div>
+</body>
+</html>
