@@ -1,8 +1,17 @@
 import {getTranslations, setRequestLocale} from 'next-intl/server';
+import PageHeader from '@/components/PageHeader';
+import ContactForms from '@/components/contact/ContactForms';
+import OfficesList from '@/components/contact/OfficesList';
 
 type Props = {
   params: Promise<{locale: string}>;
 };
+
+export async function generateMetadata({params}: Props) {
+  const {locale} = await params;
+  const t = await getTranslations({locale, namespace: 'Contact'});
+  return {title: t('title')};
+}
 
 export default async function ContactPage({params}: Props) {
   const {locale} = await params;
@@ -10,13 +19,10 @@ export default async function ContactPage({params}: Props) {
   const t = await getTranslations('Contact');
 
   return (
-    <main className="flex-1">
-      <section className="mx-auto max-w-5xl px-6 py-24">
-        <h1 className="text-4xl font-bold tracking-tight text-brand-navy md:text-5xl">
-          {t('title')}
-        </h1>
-        <p className="mt-6 max-w-3xl text-lg text-slate-700">{t('intro')}</p>
-      </section>
-    </main>
+    <>
+      <PageHeader title={t('title')} intro={t('intro')} />
+      <ContactForms />
+      <OfficesList />
+    </>
   );
 }

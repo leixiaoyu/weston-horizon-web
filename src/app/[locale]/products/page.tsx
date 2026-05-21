@@ -1,8 +1,17 @@
 import {getTranslations, setRequestLocale} from 'next-intl/server';
+import PageHeader from '@/components/PageHeader';
+import CategorySection from '@/components/products/CategorySection';
+import IndustriesGrid from '@/components/products/IndustriesGrid';
 
 type Props = {
   params: Promise<{locale: string}>;
 };
+
+export async function generateMetadata({params}: Props) {
+  const {locale} = await params;
+  const t = await getTranslations({locale, namespace: 'Products'});
+  return {title: t('title')};
+}
 
 export default async function ProductsPage({params}: Props) {
   const {locale} = await params;
@@ -10,13 +19,12 @@ export default async function ProductsPage({params}: Props) {
   const t = await getTranslations('Products');
 
   return (
-    <main className="flex-1">
-      <section className="mx-auto max-w-5xl px-6 py-24">
-        <h1 className="text-4xl font-bold tracking-tight text-brand-navy md:text-5xl">
-          {t('title')}
-        </h1>
-        <p className="mt-6 max-w-3xl text-lg text-slate-700">{t('intro')}</p>
-      </section>
-    </main>
+    <>
+      <PageHeader title={t('title')} intro={t('intro')} />
+      <CategorySection category="antimonyFr" />
+      <CategorySection category="halogenFreeFr" />
+      <CategorySection category="engineeringPlastics" />
+      <IndustriesGrid />
+    </>
   );
 }
