@@ -4,6 +4,8 @@ import {getMessages, setRequestLocale} from 'next-intl/server';
 import {notFound} from 'next/navigation';
 import type {ReactNode} from 'react';
 import {routing} from '@/i18n/routing';
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
   title: {
@@ -36,7 +38,11 @@ export default async function LocaleLayout({children, params}: Props) {
 
   return (
     <NextIntlClientProvider locale={locale} messages={messages}>
-      {children}
+      <Header />
+      <main className="flex-1">
+        {children}
+      </main>
+      <Footer />
     </NextIntlClientProvider>
   );
 }
