@@ -20,7 +20,7 @@ export default async function Header() {
       <Container className="flex items-center justify-between gap-8 py-4 sm:py-5">
         {/* Logo */}
         <Link href="/" aria-label="Weston Horizon — home" className="shrink-0">
-          <Logo className="h-14 sm:h-20 md:h-24 w-auto" priority />
+          <Logo className="h-16 sm:h-24 md:h-28 w-auto" priority />
         </Link>
 
         {/* Desktop nav */}
