@@ -16,20 +16,20 @@ export default async function Header() {
   ];
 
   return (
-    <header className="sticky top-0 z-40 bg-brand-cream border-b border-brand-gray">
-      <Container className="flex items-center justify-between h-16 relative">
+    <header className="sticky top-0 z-40 bg-brand-cream border-b border-brand-gray shadow-[0_2px_6px_rgba(23,48,84,0.04)]">
+      <Container className="flex items-center justify-between gap-8 py-4 sm:py-5">
         {/* Logo */}
-        <Link href="/" aria-label="Weston Horizon — home">
-          <Logo className="h-9 sm:h-10 w-auto" priority />
+        <Link href="/" aria-label="Weston Horizon — home" className="shrink-0">
+          <Logo className="h-14 sm:h-20 md:h-24 w-auto" priority />
         </Link>
 
         {/* Desktop nav */}
-        <nav className="hidden md:flex items-center gap-8" aria-label="Main navigation">
+        <nav className="hidden md:flex items-center gap-10" aria-label="Main navigation">
           {navItems.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="text-sm text-brand-slate hover:text-brand-navy transition-colors font-medium"
+              className="text-[15px] text-brand-slate hover:text-brand-navy transition-colors font-medium"
             >
               {item.label}
             </Link>
