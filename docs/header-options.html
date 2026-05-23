@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Weston Horizon — Header Options</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --navy: #173054;
+      --cream: #F8F7F4;
+      --teal: #3A868F;
+      --slate: #6B7B8E;
+      --gray: #F1F4F7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background: var(--cream);
+      color: var(--navy);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .decision-banner {
+      position: sticky; top: 0; z-index: 100;
+      background: var(--navy); color: var(--cream);
+      padding: 10px 24px; font-size: 13px; text-align: center;
+      border-bottom: 1px solid rgba(248,247,244,0.15);
+    }
+
+    .label {
+      max-width: 1200px; margin: 64px auto 16px; padding: 0 24px;
+      font-size: 12px; text-transform: uppercase; letter-spacing: 0.12em;
+      color: var(--slate); font-weight: 600;
+    }
+    .label .name { color: var(--navy); font-size: 22px; text-transform: none; letter-spacing: -0.01em; margin-top: 4px; font-weight: 700; }
+    .label .desc { color: var(--slate); font-size: 14px; text-transform: none; letter-spacing: 0; margin-top: 6px; font-weight: 400; max-width: 720px; }
+    .mock { border: 1px solid #e2e8f0; border-radius: 14px; overflow: hidden; max-width: 1200px; margin: 0 auto; background: var(--cream); }
+
+    .hero {
+      padding: 80px 48px 96px;
+      background: var(--cream);
+    }
+    .hero-inner { max-width: 1100px; margin: 0 auto; }
+    .hero-eyebrow {
+      font-size: 12px; text-transform: uppercase; letter-spacing: 0.12em;
+      color: var(--teal); font-weight: 600; margin-bottom: 16px;
+    }
+    .hero-title {
+      font-size: 56px; line-height: 1.05; font-weight: 800;
+      letter-spacing: -0.025em; color: var(--navy);
+      max-width: 900px; margin-bottom: 20px;
+    }
+    .hero-sub {
+      font-size: 18px; line-height: 1.55; color: rgba(23,48,84,0.75);
+      max-width: 680px; margin-bottom: 32px;
+    }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      padding: 12px 24px; border-radius: 6px; font-size: 15px;
+      font-weight: 500; display: inline-flex; align-items: center; gap: 6px;
+      transition: opacity 0.15s ease;
+    }
+    .btn:hover { opacity: 0.9; }
+    .btn-primary { background: var(--navy); color: var(--cream); }
+    .btn-secondary { background: transparent; color: var(--navy); border: 1px solid var(--navy); }
+
+    /* ============================================ OPTION A ============================================ */
+    .header-a {
+      background: var(--cream);
+      border-bottom: 1px solid var(--gray);
+      box-shadow: 0 2px 6px rgba(23,48,84,0.04);
+    }
+    .header-a-inner {
+      max-width: 1100px; margin: 0 auto;
+      padding: 18px 48px;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 32px;
+    }
+    .header-a .logo { height: 64px; width: auto; flex-shrink: 0; }
+    .header-a nav { display: flex; gap: 32px; }
+    .header-a nav a {
+      font-size: 15px; color: var(--slate); font-weight: 500;
+      padding: 8px 4px;
+    }
+    .header-a nav a:hover { color: var(--navy); }
+    .header-a .lang { font-size: 14px; color: var(--slate); }
+    .header-a .lang:hover { color: var(--teal); }
+
+    /* ============================================ OPTION B ============================================ */
+    .header-b {
+      background: var(--navy);
+      padding: 0;
+    }
+    .header-b-inner {
+      max-width: 1100px; margin: 0 auto;
+      padding: 18px 48px;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 32px;
+    }
+    .header-b .logo {
+      height: 56px; width: auto;
+      filter: brightness(0) invert(1);
+      flex-shrink: 0;
+    }
+    .header-b nav { display: flex; gap: 32px; }
+    .header-b nav a {
+      font-size: 15px; color: rgba(248,247,244,0.75); font-weight: 500;
+      padding: 8px 4px;
+    }
+    .header-b nav a:hover { color: var(--cream); }
+    .header-b .lang {
+      font-size: 14px; color: rgba(248,247,244,0.7);
+      border: 1px solid rgba(248,247,244,0.2);
+      padding: 6px 14px; border-radius: 4px;
+    }
+    .header-b .lang:hover { color: var(--cream); border-color: var(--cream); }
+
+    /* ============================================ OPTION C ============================================ */
+    .header-c-top {
+      background: var(--cream);
+      padding: 20px 0;
+      border-bottom: 1px solid var(--gray);
+    }
+    .header-c-top-inner {
+      max-width: 1100px; margin: 0 auto;
+      padding: 0 48px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .header-c-top .logo { height: 72px; width: auto; }
+    .header-c-top .contact {
+      font-size: 13px; color: var(--slate);
+      display: flex; flex-direction: column; align-items: flex-end; gap: 4px;
+    }
+    .header-c-top .contact .label-line { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--slate); }
+    .header-c-top .contact .email { font-size: 14px; color: var(--teal); font-weight: 500; }
+
+    .header-c-bottom { background: var(--navy); }
+    .header-c-bottom-inner {
+      max-width: 1100px; margin: 0 auto;
+      padding: 14px 48px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .header-c-bottom nav { display: flex; gap: 32px; }
+    .header-c-bottom nav a {
+      font-size: 14px; color: rgba(248,247,244,0.75); font-weight: 500;
+      padding: 4px 0;
+    }
+    .header-c-bottom nav a:hover { color: var(--cream); }
+    .header-c-bottom .lang { font-size: 13px; color: rgba(248,247,244,0.7); }
+    .header-c-bottom .lang:hover { color: var(--cream); }
+  </style>
+</head>
+<body>
+
+  <div class="decision-banner">
+    Compare the three header treatments — scroll through. After choosing, tell me <strong>A</strong>, <strong>B</strong>, or <strong>C</strong>.
+  </div>
+
+  <!-- OPTION A -->
+  <div class="label">
+    <div>OPTION A</div>
+    <div class="name">Bigger logo, taller header, same cream background</div>
+    <div class="desc">Wordmark grows from 36px to 64px tall. Header gains a subtle drop shadow to feel anchored. Nav stays right-aligned. Minimal change from current — fastest path.</div>
+  </div>
+  <div class="mock">
+    <header class="header-a">
+      <div class="header-a-inner">
+        <img src="../public/logo.svg" alt="Weston Horizon" class="logo" />
+        <nav>
+          <a href="#">Home</a>
+          <a href="#">About</a>
+          <a href="#">Products</a>
+          <a href="#">Contact</a>
+        </nav>
+        <a href="#" class="lang">中文</a>
+      </div>
+    </header>
+    <div class="hero">
+      <div class="hero-inner">
+        <div class="hero-eyebrow">Specialty flame-retardant additives</div>
+        <h1 class="hero-title">Antimony chemistry, from source, with technical depth.</h1>
+        <p class="hero-sub">Backed by over 35 years of Heyi Industrial manufacturing, our North America team co-develops the right additive package with you — no middleman markup, full supply chain traceability.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#">Browse Products →</a>
+          <a class="btn btn-secondary" href="#">Request a Sample</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OPTION B -->
+  <div class="label">
+    <div>OPTION B</div>
+    <div class="name">Navy header bar with cream wordmark</div>
+    <div class="desc">High-contrast industrial feel. Wordmark inverts to cream/white so it pops on navy. Lang switcher in a bordered pill. Stronger separation between chrome and content.</div>
+  </div>
+  <div class="mock">
+    <header class="header-b">
+      <div class="header-b-inner">
+        <img src="../public/logo.svg" alt="Weston Horizon" class="logo" />
+        <nav>
+          <a href="#">Home</a>
+          <a href="#">About</a>
+          <a href="#">Products</a>
+          <a href="#">Contact</a>
+        </nav>
+        <a href="#" class="lang">中文</a>
+      </div>
+    </header>
+    <div class="hero">
+      <div class="hero-inner">
+        <div class="hero-eyebrow">Specialty flame-retardant additives</div>
+        <h1 class="hero-title">Antimony chemistry, from source, with technical depth.</h1>
+        <p class="hero-sub">Backed by over 35 years of Heyi Industrial manufacturing, our North America team co-develops the right additive package with you — no middleman markup, full supply chain traceability.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#">Browse Products →</a>
+          <a class="btn btn-secondary" href="#">Request a Sample</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OPTION C -->
+  <div class="label">
+    <div>OPTION C</div>
+    <div class="name">Two-row header: prominent wordmark on top, navy nav strip below</div>
+    <div class="desc">Top row gives the logo full spotlight (72px tall). Contact email shown far right. Bottom navy strip carries nav + language. Common pattern across industrial-chemicals trade sites (Lanxess, Clariant, Albemarle).</div>
+  </div>
+  <div class="mock">
+    <header>
+      <div class="header-c-top">
+        <div class="header-c-top-inner">
+          <img src="../public/logo.svg" alt="Weston Horizon" class="logo" />
+          <div class="contact">
+            <span class="label-line">North America</span>
+            <span class="email">info@westonhorizon.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="header-c-bottom">
+        <div class="header-c-bottom-inner">
+          <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Products</a>
+            <a href="#">Contact</a>
+          </nav>
+          <a href="#" class="lang">中文</a>
+        </div>
+      </div>
+    </header>
+    <div class="hero">
+      <div class="hero-inner">
+        <div class="hero-eyebrow">Specialty flame-retardant additives</div>
+        <h1 class="hero-title">Antimony chemistry, from source, with technical depth.</h1>
+        <p class="hero-sub">Backed by over 35 years of Heyi Industrial manufacturing, our North America team co-develops the right additive package with you — no middleman markup, full supply chain traceability.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#">Browse Products →</a>
+          <a class="btn btn-secondary" href="#">Request a Sample</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="height: 80px;"></div>
+
+</body>
+</html>
