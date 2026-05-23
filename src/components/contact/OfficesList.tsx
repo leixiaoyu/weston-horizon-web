@@ -41,10 +41,12 @@ export default async function OfficesList() {
                 {office.name}
               </h3>
               <address className="mt-4 not-italic space-y-1">
-                <p className="text-sm text-brand-slate whitespace-pre-line">
-                  {office.address}
-                </p>
-                {office.phone && (
+                {!office.address.startsWith('[TBD') && (
+                  <p className="text-sm text-brand-slate whitespace-pre-line">
+                    {office.address}
+                  </p>
+                )}
+                {office.phone && !office.phone.startsWith('[TBD') && (
                   <p className="text-sm text-brand-slate mt-2">
                     {office.phone}
                   </p>
@@ -59,9 +61,14 @@ export default async function OfficesList() {
                     </a>
                   </p>
                 )}
-                {office.email && office.email.startsWith('[TBD') && (
-                  <p className="text-sm text-brand-slate mt-1">{office.email}</p>
-                )}
+                {/* Fallback when every field is still a [TBD] placeholder */}
+                {office.address.startsWith('[TBD') &&
+                  office.phone.startsWith('[TBD') &&
+                  office.email.startsWith('[TBD') && (
+                    <p className="text-sm text-brand-slate italic">
+                      Contact details available on request.
+                    </p>
+                  )}
               </address>
             </div>
           ))}

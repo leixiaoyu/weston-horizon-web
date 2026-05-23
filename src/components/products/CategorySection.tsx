@@ -19,8 +19,10 @@ const categoryConfig: Record<
     showHalogenPill: false,
   },
   halogenFreeFr: {
-    // Sage tint: sustainability semaphore (see wh-brand SKILL.md)
-    bg: 'bg-brand-sage/5',
+    // Sage tint + left rail: sustainability semaphore (see wh-brand SKILL.md).
+    // Both the deeper tint and the 6px rail are what make the halogen-free
+    // section register at a glance — sage is the brand's sustainability color.
+    bg: 'bg-brand-sage/10 border-l-[6px] border-l-brand-sage',
     showHalogenPill: true,
   },
   engineeringPlastics: {
@@ -33,9 +35,16 @@ export default async function CategorySection({category}: Props) {
   const t = await getTranslations('Products');
   const {bg, showHalogenPill} = categoryConfig[category];
 
-  // next-intl returns arrays for array keys
-  const typicalProducts = t.raw(`categories.${category}.typicalProducts`) as string[];
-  const applications = t.raw(`categories.${category}.applications`) as string[];
+  // next-intl returns the raw value when present; for missing keys (e.g. the
+  // zh-CN stub) it may return a non-array, which previously caused build
+  // failures during static export. Guard with Array.isArray and then strip
+  // any [TBD ...] placeholder rows so they don't render publicly.
+  const rawProducts = t.raw(`categories.${category}.typicalProducts`);
+  const typicalProducts: string[] = (Array.isArray(rawProducts) ? rawProducts : [])
+    .filter((item: string) => !item.startsWith('[TBD'));
+  const rawApplications = t.raw(`categories.${category}.applications`);
+  const applications: string[] = (Array.isArray(rawApplications) ? rawApplications : [])
+    .filter((item: string) => !item.startsWith('[TBD'));
 
   return (
     <section className={`py-16 md:py-20 ${bg}`}>

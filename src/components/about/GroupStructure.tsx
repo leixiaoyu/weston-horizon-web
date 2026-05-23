@@ -34,7 +34,7 @@ export default async function GroupStructure() {
   return (
     <section className="py-16 md:py-20">
       <Container>
-        <p className="text-xs font-medium uppercase tracking-widest text-brand-slate mb-10">
+        <p className="text-lg text-brand-navy/75 leading-relaxed max-w-3xl mb-12">
           {t('groupStructure.intro')}
         </p>
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
